@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Team</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 60px 40px;
+            max-width: 800px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            padding: 20px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .team-member h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .team-member p {
+            color: #777;
+            font-size: 0.95em;
+        }
+
+        .cta-button {
+            margin-top: 40px;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Our Team</h1>
+        <p class="description">
+            Great to have you on board! We're excited to work with talented individuals like you. 
+            Let's collaborate and build something amazing together.
+        </p>
+
+        <div class="team-grid">
+            <div class="team-member">
+                <h3>🎯 Vision</h3>
+                <p>Innovative solutions that make a difference</p>
+            </div>
+            <div class="team-member">
+                <h3>🤝 Collaboration</h3>
+                <p>Working together toward common goals</p>
+            </div>
+            <div class="team-member">
+                <h3>⚡ Excellence</h3>
+                <p>Delivering quality in everything we do</p>
+            </div>
+        </div>
+
+        <button class="cta-button">Get Started</button>
+                <button class="cta-button">Get Started</button>
+
+    </div>
+</body>
+</html>
