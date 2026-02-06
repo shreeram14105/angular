@@ -1,0 +1,21 @@
+{
+    "name": "Sample Project",
+    "version": "1.0.0",
+    "description": "A sample JSON configuration file",
+    "author": "Your Name",
+    "settings": {
+        "debug": true,
+        "timeout": 5000,
+        "maxRetries": 3
+    },
+    "endpoints": [
+        {
+            "name": "API",
+            "url": "https://api.example.com"
+        },
+        {
+            "name": "Database",
+            "url": "https://db.example.com"
+        }
+    ]
+}
